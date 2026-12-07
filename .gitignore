@@ -1,0 +1,43 @@
+# Python and local tooling
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+.DS_Store
+
+# Local configuration, credentials, and authorization
+.env
+.env.*
+!.env.example
+config.local.*
+config.*.local.*
+secrets/
+credentials/
+.aws/
+.codex/
+*.session
+*.session-*
+*.pem
+*.key
+
+# Runtime / personal data: keep these outside the repository
+data/
+logs/
+backups/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.docx
+*.zip
+*.tar
+*.gz
